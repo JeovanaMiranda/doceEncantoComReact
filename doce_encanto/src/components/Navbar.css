@@ -1,0 +1,78 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: #fff;
+  position: relative;
+}
+
+.logo {
+  width: 150px;
+}
+
+/* Botão hambúrguer */
+.hamburger {
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 5px;
+}
+
+.hamburger span {
+  width: 25px;
+  height: 3px;
+  background-color: #333;
+  border-radius: 2px;
+}
+
+/* Menu escondido */
+.nav-links {
+  display: none;
+  flex-direction: column;
+  position: absolute;
+  top: 40px;
+  right: 0px;
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.nav-links li {
+  margin: 10px 0;
+  list-style: none;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+}
+
+/* Quando o menu estiver aberto */
+.nav-links.open {
+  display: flex;
+}
+
+/* Responsivo — tela grande */
+@media (min-width: 768px) {
+  .hamburger {
+    display: none;
+  }
+  .navbar
+  {
+    padding-left: 170px;
+    padding-right: 170px;
+  }
+  .nav-links {
+    display: flex;
+    flex-direction: row;
+    gap: 70px;
+    position: static;
+    background: none;
+    box-shadow: none;
+  }
+
+  .nav-links li {
+    margin: 0 10px;
+  }
+}
