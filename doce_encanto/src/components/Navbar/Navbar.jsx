@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import './Navbar.css';
-import logo from '../assets/img/logos/LogoHorizontal.png';
+import logo from '../../assets/img/logos/LogoHorizontal.png';
 
 function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);

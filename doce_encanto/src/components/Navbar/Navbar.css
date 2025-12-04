@@ -3,7 +3,7 @@
   justify-content: space-between;
   align-items: center;
   padding: 10px 20px;
-  background-color: #fff;
+  background-color: #360909;
   position: relative;
 }
 
@@ -45,7 +45,7 @@
 
 .nav-links a {
   text-decoration: none;
-  color: #333;
+  color: #ffffff;
 }
 
 /* Quando o menu estiver aberto */
@@ -54,12 +54,30 @@
 }
 
 /* Responsivo — tela grande */
-@media (min-width: 768px) {
+@media (min-width: 1024px) {
   .hamburger {
     display: none;
   }
-  .navbar
-  {
+  .navbar {
+    padding-left: 50px;
+    padding-right: 50px;
+  }
+  .nav-links {
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+    font-size: 9pt;
+    position: static;
+    background: none;
+    box-shadow: none;
+  }
+
+  .nav-links li {
+    margin: 0 10px;
+  }
+}
+@media (min-width: 1330px) {
+  .navbar {
     padding-left: 170px;
     padding-right: 170px;
   }
@@ -71,7 +89,6 @@
     background: none;
     box-shadow: none;
   }
-
   .nav-links li {
     margin: 0 10px;
   }
